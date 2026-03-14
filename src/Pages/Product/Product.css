@@ -1,0 +1,15 @@
+.product-page{
+    min-height: 100vh;
+}
+
+.halfdiv{
+    width: 50%;
+}
+.product-images-div{
+    height: 100vh;
+    background-color: aqua;
+}
+.product-info-div{
+    background-color: aquamarine;
+    height: 100vh;
+}
